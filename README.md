@@ -21,4 +21,4 @@ Static site — open `index.html` in a browser, or serve the folder with any sta
 
 ## Author
 
-Guilherme Azeredo — [GitHub](https://github.com/azeredo-99) · [LinkedIn](https://www.linkedin.com/in/guilherme-azeredo-a11bb0254/)
+Guilherme Azeredo — [GitHub](https://github.com/azeredo-99) · [LinkedIn](https://www.linkedin.com/in/azered0)
